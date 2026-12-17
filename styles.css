@@ -1096,3 +1096,5 @@ html.mu :is(#playerModalOverlay,#collegeModalOverlay,#colHoverTip,#bfColTip) *::
 html.mu :is(a,button,input,select,textarea,[role=button],[role=tab],[tabindex]):focus-visible,
 #chatPanel :is(a,button,input,select,textarea,[role=button],[role=tab],[tabindex]):focus-visible{outline:2px solid #c98aa0!important;outline-offset:2px!important}
 
+/* ===== css/034-popup-layer-fix.css ===== */
+#rec-pane.pp-float #rec-subtabs,#rec-pane.pp-float #schedule-pane{display:none!important}
